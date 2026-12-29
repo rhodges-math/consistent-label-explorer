@@ -1,0 +1,8 @@
+Consistent label explorer
+Copyright 2026 Reuven Hodges
+
+An interactive companion to R. Hodges and H. Yin, *The Weight of Three Flags*
+(arXiv:2612.45309).
+
+The site bundles KaTeX 0.19.4 (MIT License) and the fonts Source Sans 3 and
+Source Serif 4 by Adobe (SIL Open Font License 1.1). See THIRD_PARTY_NOTICES.md.
